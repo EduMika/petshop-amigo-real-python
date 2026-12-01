@@ -1,0 +1,37 @@
+,codigo_cita,fecha,sede,especie,mascota,raza_o_pelaje,peso_kg,dueno,groomer,servicio,duracion_min,precio_base,descuento,igv,total_pagado,metodo_pago,calificacion,subtotal_neto,ingreso_por_minuto,margen_estimado
+AR001,CAR-001,2026-11-01,Carabayllo,Perro,Max,Raza: Golden Retriever (Grande + Deslanado),29.5,Carlos Mendoza,Valeria Ríos,Corte y Grooming,90,120.0,12.0,19.44,127.44,VISA (************4821),5,108.0,1.42,66.0
+AR002,CAR-002,2026-11-01,Carabayllo,Gato,Michi,Pelo Largo (Protocolo Antiestrés),4.4,Andrea Salas,Camila Vega,Baño Básico,50,64.0,0.0,11.52,75.52,Yape,5,64.0,1.51,41.6
+AR003,CAL-001,2026-11-02,Callao,Perro,Toby,Raza: Shih Tzu (Pequeño),6.2,Jorge Ramírez,Renzo Paredes,Baño Medicado,60,55.0,5.5,8.91,58.41,Efectivo,4,49.5,0.97,30.25
+AR004,CAL-002,2026-11-02,Callao,Gato,Luna,Pelo Corto (Protocolo Antiestrés),3.7,Lucía Torres,Fiorella Cruz,Corte y Grooming,85,83.0,8.3,13.45,88.15,Mastercard (************9034),5,74.7,1.04,45.65
+AR005,CAR-003,2026-11-03,Carabayllo,Perro,Rocky,Raza: Bulldog Francés (Mediano),13.0,Diego Quispe,Valeria Ríos,Spa Completo,110,113.0,11.3,18.31,120.01,VISA (************1120),5,101.7,1.09,62.15
+AR006,CAL-003,2026-11-03,Callao,Perro,Bruno,Raza: Labrador (Grande),31.0,Paola Chávez,Renzo Paredes,Baño Básico,45,73.0,0.0,13.14,86.14,Plin,4,73.0,1.91,47.45
+AR007,CAR-004,2026-11-04,Carabayllo,Gato,Simba,Pelo Largo (Protocolo Antiestrés),5.2,Luis Huamán,Camila Vega,Spa Completo,100,120.0,18.0,18.36,120.36,VISA (************7745),5,102.0,1.2,60.0
+AR008,CAL-004,2026-11-04,Callao,Gato,Nala,Pelo Corto (Estándar),3.5,Sofía Castro,Fiorella Cruz,Baño Básico,50,42.0,0.0,7.56,49.56,Efectivo,3,42.0,0.99,27.3
+AR009,CAR-005,2026-11-05,Carabayllo,Perro,Kira,Raza: Schnauzer (Pequeño),7.8,Miguel Flores,Valeria Ríos,Corte y Grooming,90,70.0,7.0,11.34,74.34,Yape,5,63.0,0.83,38.5
+AR010,CAL-005,2026-11-05,Callao,Perro,Zeus,Raza: Husky Siberiano (Grande + Deslanado),27.4,Diana Rojas,Renzo Paredes,Spa Completo,110,145.0,21.75,22.19,145.44,Mastercard (************3318),5,123.25,1.32,72.5
+AR011,CAR-006,2026-11-06,Carabayllo,Perro,Coco,Raza: Poodle (Pequeño),5.4,Rosa Medina,Valeria Ríos,Baño Medicado,60,55.0,0.0,9.9,64.9,Efectivo,4,55.0,1.08,35.75
+AR012,CAL-006,2026-11-06,Callao,Gato,Oreo,Pelo Largo (Protocolo Antiestrés),4.8,Héctor Silva,Fiorella Cruz,Baño Medicado,65,80.0,8.0,12.96,84.96,Yape,5,72.0,1.31,44.0
+AR013,CAR-007,2026-11-07,Carabayllo,Gato,Milo,Pelo Corto (Protocolo Antiestrés),4.1,Elena Vargas,Camila Vega,Baño Básico,50,50.0,0.0,9.0,59.0,Plin,5,50.0,1.18,32.5
+AR014,CAL-007,2026-11-07,Callao,Perro,Lucas,Raza: Beagle (Mediano),14.5,Raúl Herrera,Renzo Paredes,Corte y Grooming,90,88.0,8.8,14.26,93.46,VISA (************6590),4,79.2,1.04,48.4
+AR015,CAR-008,2026-11-08,Carabayllo,Perro,Lola,Raza: Cocker Spaniel (Mediano + Deslanado),15.2,Patricia León,Valeria Ríos,Corte y Grooming,90,103.0,10.3,16.69,109.39,Mastercard (************2214),5,92.7,1.22,56.65
+AR016,CAL-008,2026-11-08,Callao,Gato,Pelusa,Pelo Largo (Protocolo Antiestrés),4.9,Fernando Díaz,Fiorella Cruz,Corte y Grooming,85,97.0,0.0,17.46,114.46,VISA (************8812),5,97.0,1.35,63.05
+AR017,CAR-009,2026-11-09,Carabayllo,Perro,Thor,Raza: Pastor Alemán (Grande + Deslanado),34.0,Julio Morales,Valeria Ríos,Baño Medicado,60,105.0,15.75,16.07,105.32,VISA (************5519),5,89.25,1.76,52.5
+AR018,CAL-009,2026-11-09,Callao,Perro,Boby,Raza: Mestizo (Mediano),16.0,Carmen Ortiz,Renzo Paredes,Baño Básico,45,56.0,0.0,10.08,66.08,Efectivo,3,56.0,1.47,36.4
+AR019,CAR-010,2026-11-10,Carabayllo,Gato,Cleo,Pelo Corto (Estándar),3.9,Natalia Peña,Camila Vega,Baño Medicado,65,58.0,5.8,9.4,61.6,Yape,5,52.2,0.95,31.9
+AR020,CAL-010,2026-11-10,Callao,Gato,Garfield,Pelo Largo (Protocolo Antiestrés),6.1,Oscar Navarro,Fiorella Cruz,Spa Completo,100,120.0,12.0,19.44,127.44,Mastercard (************4102),5,108.0,1.27,66.0
+AR021,CAR-011,2026-11-11,Carabayllo,Perro,Princesa,Raza: Bichón Maltés (Pequeño),4.6,Claudia Ruiz,Valeria Ríos,Spa Completo,110,95.0,9.5,15.39,100.89,Yape,5,85.5,0.92,52.25
+AR022,CAL-011,2026-11-11,Callao,Perro,Duke,Raza: Rottweiler (Grande),38.0,Andrés Campos,Renzo Paredes,Baño Medicado,60,90.0,0.0,16.2,106.2,VISA (************7901),4,90.0,1.77,58.5
+AR023,CAR-012,2026-11-12,Carabayllo,Perro,Chispita,Raza: Yorkshire (Pequeño),3.2,Verónica Cruz,Valeria Ríos,Baño Básico,45,38.0,0.0,6.84,44.84,Efectivo,5,38.0,1.0,24.7
+AR024,CAL-012,2026-11-12,Callao,Gato,Kuro,Pelo Corto (Protocolo Antiestrés),4.3,Mateo Aguilar,Fiorella Cruz,Baño Básico,50,50.0,5.0,8.1,53.1,Plin,5,45.0,1.06,27.5
+AR025,CAR-013,2026-11-14,Carabayllo,Gato,Mishi,Pelo Largo (Protocolo Antiestrés),4.7,Gabriela Soto,Camila Vega,Corte y Grooming,85,97.0,9.7,15.71,103.01,VISA (************3044),5,87.3,1.21,53.35
+AR026,CAL-013,2026-11-14,Callao,Perro,Peluche,Raza: Pomerania (Pequeño + Deslanado),3.8,Isabel Molina,Renzo Paredes,Corte y Grooming,90,85.0,8.5,13.77,90.27,Mastercard (************6688),5,76.5,1.0,46.75
+AR027,CAR-014,2026-11-15,Carabayllo,Perro,Sasha,Raza: Border Collie (Mediano + Deslanado),19.2,Pedro Castillo,Valeria Ríos,Spa Completo,110,128.0,19.2,19.58,128.38,VISA (************9921),5,108.8,1.17,64.0
+AR028,CAL-014,2026-11-15,Callao,Perro,Firulais,Raza: Mestizo (Pequeño),8.4,Mónica Lozano,Renzo Paredes,Baño Básico,45,38.0,0.0,6.84,44.84,Efectivo,4,38.0,1.0,24.7
+AR029,CAR-015,2026-11-17,Carabayllo,Gato,Nube,Pelo Largo (Protocolo Antiestrés),4.0,Daniela Bravo,Camila Vega,Baño Medicado,65,80.0,0.0,14.4,94.4,Yape,4,80.0,1.45,52.0
+AR030,CAL-015,2026-11-17,Callao,Gato,Felix,Pelo Corto (Protocolo Antiestrés),4.6,Ricardo Palma,Fiorella Cruz,Corte y Grooming,85,83.0,8.3,13.45,88.15,Yape,5,74.7,1.04,45.65
+AR031,CAR-016,2026-11-19,Carabayllo,Perro,Hachiko,Raza: Akita (Grande + Deslanado),33.5,Esteban Luna,Valeria Ríos,Spa Completo,110,145.0,14.5,23.49,153.99,Mastercard (************1455),5,130.5,1.4,79.75
+AR032,CAL-016,2026-11-19,Callao,Perro,Rocco,Raza: Boxer (Mediano),24.0,Lorena Gil,Renzo Paredes,Baño Medicado,60,73.0,7.3,11.83,77.53,Plin,4,65.7,1.29,40.15
+AR033,CAR-017,2026-11-21,Carabayllo,Perro,Canela,Raza: Dachshund (Pequeño),6.5,Silvia Ramos,Valeria Ríos,Baño Básico,45,38.0,3.8,6.16,40.36,Yape,5,34.2,0.9,20.9
+AR034,CAL-017,2026-11-21,Callao,Gato,Moka,Pelo Largo (Protocolo Antiestrés),5.0,Arturo Vera,Fiorella Cruz,Spa Completo,100,120.0,12.0,19.44,127.44,VISA (************7320),5,108.0,1.27,66.0
+AR035,CAR-018,2026-11-23,Carabayllo,Gato,Tom,Pelo Corto (Estándar),4.2,Beatriz Poma,Camila Vega,Baño Básico,50,42.0,0.0,7.56,49.56,Efectivo,3,42.0,0.99,27.3
+AR036,CAL-018,2026-11-23,Callao,Perro,Apolo,Raza: Samoyedo (Grande + Deslanado),26.8,César Delgado,Renzo Paredes,Corte y Grooming,90,120.0,18.0,18.36,120.36,VISA (************5009),5,102.0,1.34,60.0
